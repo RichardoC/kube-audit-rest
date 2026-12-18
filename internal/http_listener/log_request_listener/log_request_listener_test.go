@@ -6,7 +6,7 @@ import (
 	eventprocessor "github.com/RichardoC/kube-audit-rest/internal/event_processor"
 	logrequestlistener "github.com/RichardoC/kube-audit-rest/internal/http_listener/log_request_listener"
 	mymock "github.com/RichardoC/kube-audit-rest/mocks"
-	"github.com/golang/mock/gomock"
+	"go.uber.org/mock/gomock"
 )
 
 func setup(t *testing.T) eventprocessor.EventProcessor {
