@@ -8,7 +8,7 @@ import (
 	eventprocessor "github.com/RichardoC/kube-audit-rest/internal/event_processor"
 	eventprocessorimpl "github.com/RichardoC/kube-audit-rest/internal/event_processor/event_processor_impl"
 	mymock "github.com/RichardoC/kube-audit-rest/mocks"
-	"github.com/golang/mock/gomock"
+	"go.uber.org/mock/gomock"
 )
 
 type mockResponseWriter struct{}

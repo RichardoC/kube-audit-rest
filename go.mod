@@ -3,13 +3,13 @@ module github.com/RichardoC/kube-audit-rest
 go 1.27.0
 
 require (
-	github.com/golang/mock v1.6.0
 	github.com/prometheus/client_golang v1.25.0
 	github.com/stretchr/testify v1.12.1
 	github.com/thought-machine/go-flags v1.7.0
 	github.com/tidwall/gjson v1.21.3
 	github.com/tidwall/sjson v1.2.12
 	go.uber.org/automaxprocs v1.6.0
+	go.uber.org/mock v0.6.0
 	go.uber.org/zap v1.28.0
 	gopkg.in/natefinch/lumberjack.v2 v2.2.1
 )
