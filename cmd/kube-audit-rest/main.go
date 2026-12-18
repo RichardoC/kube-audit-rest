@@ -17,7 +17,7 @@ import (
 	"log"
 	"os"
 	"os/signal"
-	"syscall"
+	"golang.org/x/sys/unix"
 
 	auditwritter "github.com/RichardoC/kube-audit-rest/internal/audit_writer"
 	diskwriter "github.com/RichardoC/kube-audit-rest/internal/audit_writer/disk_writer"
@@ -88,7 +88,7 @@ func main() {
 	done := make(chan bool)
 	quit := make(chan os.Signal, 1)
 	signal.Notify(quit, os.Interrupt)
-	signal.Notify(quit, syscall.SIGTERM)
+	signal.Notify(quit, unix.SIGTERM)
 
 	go func() {
 		<-quit
